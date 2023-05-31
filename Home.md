@@ -1,5 +1,12 @@
-Welcome to the ruleshots wiki!
+Bem Vindo a Wiki do RuleShots!
 
-![Diagrama Caso de Uso](https://github.com/LucasParaiso/ruleshots/assets/62018977/652fe4c1-eb07-4c18-9c43-1858e437dc3e)
-![Diagrama de Componentes](https://github.com/LucasParaiso/ruleshots/assets/62018977/12017bc7-65a0-424c-a0b2-11e7fba61a53)
-![Diagrama de Implantacao](https://github.com/LucasParaiso/ruleshots/assets/62018977/68d624f5-3998-4e8c-a918-48ab257f21da)
+# Diagramas
+
+## Diagrama de Caso de Uso
+![Diagrama de Caso de Uso](https://github.com/LucasParaiso/ruleshots/assets/62018977/123f5e41-3691-44f1-92f1-75a7bb641073)
+
+## Diagrama de Componentes
+![Diagrama de Componentes](https://github.com/LucasParaiso/ruleshots/assets/62018977/08f9129c-96c5-4a16-a9ee-918ec0c3cebf)
+
+## Diagrama de Implantação
+![Diagrama de Implantação](https://github.com/LucasParaiso/ruleshots/assets/62018977/01575a75-3756-4c58-b787-a0bbe17f771f)
